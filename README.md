@@ -28,6 +28,8 @@ Awesome List of tools that can be used by conversational agents and LLMs. Geared
     - [DataFuel](https://www.datafuel.dev/) - DataFuel API scrapes entire websites and knowledge bases in a single query.
 - Memory
     - [Mem0](https://github.com/mem0ai/mem0) - Mem0 (pronounced as "mem-zero") enhances AI assistants and agents with an intelligent memory layer, enabling personalized AI interactions.
+- Media & Video Generation
+    - [Kling AI API & MCP](https://kling.ai/app/mcp/guide) - Official Kling AI REST API and OAuth 2.1 Streamable HTTP MCP server giving agents text-to-video, image-to-video, multi-shot storyboard, and motion-control tools.
 ## Premade Tools
 - [Langchain Toolkits ](https://python.langchain.com/v0.1/docs/integrations/toolkits/) - Toolkits are collections of tools that are designed to be used together for specific tasks. They have convenient loading methods.
 
