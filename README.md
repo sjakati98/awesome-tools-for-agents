@@ -28,6 +28,8 @@ Awesome List of tools that can be used by conversational agents and LLMs. Geared
     - [DataFuel](https://www.datafuel.dev/) - DataFuel API scrapes entire websites and knowledge bases in a single query.
 - Memory
     - [Mem0](https://github.com/mem0ai/mem0) - Mem0 (pronounced as "mem-zero") enhances AI assistants and agents with an intelligent memory layer, enabling personalized AI interactions.
+- Payments
+    - [IMBA Wallet Agent API & MCP](https://api-docs.imbawallet.com/agent) - Ed25519-signed OpenAPI 3.0.3 API and MIT-licensed MCP servers (`https://github.com/IMBAwallet/agent-mcp`) letting AI agents issue prepaid virtual Visa/Mastercard cards, buy 150+ country travel eSIMs, and purchase 20,000+ gift cards with zero crypto-withdrawal endpoints.
 ## Premade Tools
 - [Langchain Toolkits ](https://python.langchain.com/v0.1/docs/integrations/toolkits/) - Toolkits are collections of tools that are designed to be used together for specific tasks. They have convenient loading methods.
 
